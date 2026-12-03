@@ -1,0 +1,59 @@
+ts,event,message_id,sha,extra
+1796215387.619176,ready,,,"{""direction"":""c2m"",""pid"":10064}"
+1796215387.618876,poll,,,"{""result"":""4.04 Not Found""}"
+1796215388.628383,poll,c2m-rate20-r01-000009,,"{""result"":""content"",""valid"":true}"
+1796215388.630340,received,c2m-rate20-r01-000009,,"{""valid"":true,""why"":""ok""}"
+1796215388.630340,convert_start,c2m-rate20-r01-000009,b7edb6d1441b6871,
+1796215388.631035,convert_end,c2m-rate20-r01-000009,b7edb6d1441b6871,"{""mqtt_rc"":0}"
+1796215389.639183,poll,c2m-rate20-r01-000029,,"{""result"":""content"",""valid"":true}"
+1796215389.640823,received,c2m-rate20-r01-000029,,"{""valid"":true,""why"":""ok""}"
+1796215389.640823,convert_start,c2m-rate20-r01-000029,5c075f2283509e33,
+1796215389.649950,convert_end,c2m-rate20-r01-000029,5c075f2283509e33,"{""mqtt_rc"":0}"
+1796215390.634982,poll,c2m-rate20-r01-000049,,"{""result"":""content"",""valid"":true}"
+1796215390.637249,received,c2m-rate20-r01-000049,,"{""valid"":true,""why"":""ok""}"
+1796215390.637249,convert_start,c2m-rate20-r01-000049,b04ad910c405b2d0,
+1796215390.638051,convert_end,c2m-rate20-r01-000049,b04ad910c405b2d0,"{""mqtt_rc"":0}"
+1796215391.621483,poll,c2m-rate20-r01-000068,,"{""result"":""content"",""valid"":true}"
+1796215391.623888,received,c2m-rate20-r01-000068,,"{""valid"":true,""why"":""ok""}"
+1796215391.623888,convert_start,c2m-rate20-r01-000068,3e4468118d06c9bc,
+1796215391.624764,convert_end,c2m-rate20-r01-000068,3e4468118d06c9bc,"{""mqtt_rc"":0}"
+1796215392.628119,poll,c2m-rate20-r01-000089,,"{""result"":""content"",""valid"":true}"
+1796215392.630210,received,c2m-rate20-r01-000089,,"{""valid"":true,""why"":""ok""}"
+1796215392.630210,convert_start,c2m-rate20-r01-000089,9a2001aa580693cc,
+1796215392.630878,convert_end,c2m-rate20-r01-000089,9a2001aa580693cc,"{""mqtt_rc"":0}"
+1796215393.623321,poll,c2m-rate20-r01-000109,,"{""result"":""content"",""valid"":true}"
+1796215393.625424,received,c2m-rate20-r01-000109,,"{""valid"":true,""why"":""ok""}"
+1796215393.625424,convert_start,c2m-rate20-r01-000109,595f06eaf236558d,
+1796215393.626382,convert_end,c2m-rate20-r01-000109,595f06eaf236558d,"{""mqtt_rc"":0}"
+1796215394.633769,poll,c2m-rate20-r01-000129,,"{""result"":""content"",""valid"":true}"
+1796215394.636056,received,c2m-rate20-r01-000129,,"{""valid"":true,""why"":""ok""}"
+1796215394.636056,convert_start,c2m-rate20-r01-000129,2b6b5f38a3a9518c,
+1796215394.636842,convert_end,c2m-rate20-r01-000129,2b6b5f38a3a9518c,"{""mqtt_rc"":0}"
+1796215395.623091,poll,c2m-rate20-r01-000148,,"{""result"":""content"",""valid"":true}"
+1796215395.625170,received,c2m-rate20-r01-000148,,"{""valid"":true,""why"":""ok""}"
+1796215395.625170,convert_start,c2m-rate20-r01-000148,f77d4154826336de,
+1796215395.626015,convert_end,c2m-rate20-r01-000148,f77d4154826336de,"{""mqtt_rc"":0}"
+1796215396.632194,poll,c2m-rate20-r01-000169,,"{""result"":""content"",""valid"":true}"
+1796215396.634054,received,c2m-rate20-r01-000169,,"{""valid"":true,""why"":""ok""}"
+1796215396.634054,convert_start,c2m-rate20-r01-000169,521b144875354c7c,
+1796215396.638242,convert_end,c2m-rate20-r01-000169,521b144875354c7c,"{""mqtt_rc"":0}"
+1796215397.632367,poll,c2m-rate20-r01-000189,,"{""result"":""content"",""valid"":true}"
+1796215397.634671,received,c2m-rate20-r01-000189,,"{""valid"":true,""why"":""ok""}"
+1796215397.634671,convert_start,c2m-rate20-r01-000189,ffa1214367e1343c,
+1796215397.635523,convert_end,c2m-rate20-r01-000189,ffa1214367e1343c,"{""mqtt_rc"":0}"
+1796215398.619950,poll,c2m-rate20-r01-000199,,"{""result"":""content"",""valid"":true}"
+1796215398.622001,received,c2m-rate20-r01-000199,,"{""valid"":true,""why"":""ok""}"
+1796215398.622001,convert_start,c2m-rate20-r01-000199,c8c08b2c5ce61460,
+1796215398.623624,convert_end,c2m-rate20-r01-000199,c8c08b2c5ce61460,"{""mqtt_rc"":0}"
+1796215399.626138,poll,c2m-rate20-r01-000199,,"{""result"":""content"",""valid"":true}"
+1796215399.628515,received,c2m-rate20-r01-000199,,"{""valid"":true,""why"":""ok""}"
+1796215399.628673,skip,c2m-rate20-r01-000199,,sudah diproses (last_id/seen)
+1796215400.621550,poll,c2m-rate20-r01-000199,,"{""result"":""content"",""valid"":true}"
+1796215400.623697,received,c2m-rate20-r01-000199,,"{""valid"":true,""why"":""ok""}"
+1796215400.623956,skip,c2m-rate20-r01-000199,,sudah diproses (last_id/seen)
+1796215401.623872,poll,c2m-rate20-r01-000199,,"{""result"":""content"",""valid"":true}"
+1796215401.626057,received,c2m-rate20-r01-000199,,"{""valid"":true,""why"":""ok""}"
+1796215401.626214,skip,c2m-rate20-r01-000199,,sudah diproses (last_id/seen)
+1796215402.623466,poll,c2m-rate20-r01-000199,,"{""result"":""content"",""valid"":true}"
+1796215402.625479,received,c2m-rate20-r01-000199,,"{""valid"":true,""why"":""ok""}"
+1796215402.625578,skip,c2m-rate20-r01-000199,,sudah diproses (last_id/seen)

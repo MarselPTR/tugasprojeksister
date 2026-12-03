@@ -1,0 +1,44 @@
+{
+  "mata_kuliah": "Sistem Terdistribusi",
+  "judul": "Replikasi Server Konversi MQTT dan CoAP",
+  "kelompok": "",
+  "anggota": [
+    {
+      "nama": "Marsel Putra Nugraha",
+      "nim": "202310370311208",
+      "kontribusi": "Menjalankan percobaan final di laptop sendiri (AMD Ryzen 7 6800H, Windows 11); datanya dipakai sebagai data utama laporan. Mengambil bukti tangkapan paket Wireshark (port 1883 dan 5683). Menguasai orkestrasi percobaan (run_experiment.py) dan alur keseluruhan sistem; meninjau bagian Metode, Arsitektur, dan Alur Kerja.",
+      "ringkas": "data utama (Ryzen 7), bukti Wireshark, modul orkestrasi percobaan"
+    },
+    {
+      "nama": "Celvin Saputra",
+      "nim": "202310370311216",
+      "kontribusi": "Menjalankan percobaan lengkap di laptop sendiri (Intel Core i7-13650HX) dan mengulang job matriks pengulangan ke-9 yang gagal sehingga datanya lengkap. Menguasai conversion server arah MQTT ke CoAP (run_m2c), publisher MQTT, dan broker; meninjau bagian Latar Belakang dan Dasar Teori.",
+      "ringkas": "data i7-13650HX, ulang job rep09, modul MQTT→CoAP, publisher, broker"
+    },
+    {
+      "nama": "Raditya Tantra Arinanta",
+      "nim": "202310370311224",
+      "kontribusi": "Menjalankan percobaan lengkap di laptop sendiri (Intel Core i5-10300H). Uji cepat di laptopnya menunjukkan job CoAP ke MQTT pada 20 pesan/detik tanpa satu pun pesan diterima, temuan yang mengarah pada perbaikan mekanisme penghentian proses. Menguasai conversion server arah CoAP ke MQTT (polling, last_id dan seen), CoAP server, dan klien CoAP; meninjau bagian Implementasi dan Pemecahan Masalah.",
+      "ringkas": "data i5-10300H, temuan kegagalan rate20 c2m, modul CoAP→MQTT, CoAP server"
+    },
+    {
+      "nama": "Erik Putra Hernanda",
+      "nim": "202310370311250",
+      "kontribusi": "Menjalankan percobaan lengkap di laptop sendiri (Intel Core i5-11400H). Menguasai pengukuran dan analisis (analyze.py: keberhasilan konversi, delay, conversion loss), pencatatan log (common.py), dan penggabungan hasil antar laptop (gabung_hasil.py); meninjau bagian Hasil, Analisis, dan Keterbatasan.",
+      "ringkas": "data i5-11400H, modul analisis, log, dan gabung hasil"
+    }
+  ],
+  "catatan_pelaksanaan": [
+    "Laptop Marsel dan Raditya menjalankan seluruh 32 job dengan versi kode terkini. Laptop Erik dan Celvin menjalankan run final dengan versi sebelum perbaikan mekanisme penghentian proses (berkas penanda berhenti kini diberi nama unik per proses). Perbaikan itu hanya menyangkut cara proses dimatikan di akhir job; logika konversi dan pengukuran tidak berubah.",
+    "Pada laptop Celvin, job matriks pengulangan ke-9 gagal pada percobaan pertama: pada arah MQTT ke CoAP, conversion server dan penerima berhenti kurang dari satu detik setelah mulai sehingga 0 dari 900 pesan diterima. Penyebab yang paling mungkin adalah berkas penanda berhenti basi dari proses lama yang nomor prosesnya (PID) dipakai ulang Windows. Kedua arah pengulangan itu dijalankan ulang dengan kode terkini (ulang_job.py); data yang gagal disimpan di folder _job_gagal dan tidak dipakai dalam tabel. Kegagalan serupa tidak muncul lagi pada 66 job yang dijalankan dengan kode terkini.",
+    "Uji cepat pertama di laptop Raditya sempat menunjukkan job CoAP ke MQTT pada 20 pesan/detik dengan 0 pesan diterima, yang diduga berasal dari masalah yang sama dan menjadi petunjuk perbaikan di atas.",
+    "Pada laptop Celvin, pemeriksa GET independen tidak berjalan pada job matriks pengulangan ke-1 arah MQTT ke CoAP; jumlah pesan diterima (100 dari 100) dihitung dari log CoAP server sehingga tidak terpengaruh.",
+    "Dua job CoAP ke MQTT (Erik pengulangan ke-10, Celvin pengulangan ke-9) menerima 601 pesan, bukan 600: satu pesan terakhir terbaca oleh polling tambahan di akhir job. ID pesannya unik dan tidak ada duplikat."
+  ],
+  "bicara": {
+    "masalah": "Celvin (MQTT) dan Raditya (CoAP)",
+    "arsitektur": "Marsel",
+    "hasil": "Erik",
+    "demo": "Celvin (MQTT→CoAP) dan Raditya (CoAP→MQTT)"
+  }
+}

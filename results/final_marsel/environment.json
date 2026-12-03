@@ -1,0 +1,32 @@
+{
+  "waktu_mulai": "2026-12-02 18:00:38",
+  "os": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.3",
+  "cpu_model": "AMD Ryzen 7 6800H with Radeon Graphics",
+  "cpu_logical_core": 16,
+  "ram": "16.4 GB",
+  "library": {
+    "aiocoap": "0.4.17",
+    "amqtt": "0.12.2",
+    "paho-mqtt": "2.2.0",
+    "scapy": "2.8.0",
+    "psutil": "7.2.2"
+  },
+  "mqtt_broker": "127.0.0.1:1883/tcp",
+  "coap_server": "127.0.0.1:5683/udp",
+  "parameter": {
+    "out": "results/final_marsel",
+    "minutes": 10.0,
+    "matrix_reps": 10,
+    "matrix_step": 10,
+    "rate_tests": "10,20",
+    "rate_count": 200,
+    "rate_reps": 3,
+    "payload_bytes": 1024,
+    "poll_interval": 1.0,
+    "drain": 5.0,
+    "sequential": false,
+    "skip_matrix": false,
+    "external_servers": false
+  }
+}

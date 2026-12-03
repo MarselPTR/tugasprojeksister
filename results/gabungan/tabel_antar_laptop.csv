@@ -1,0 +1,5 @@
+laptop,os,cpu,core,ram,python,menit_per_ulangan,payload_byte,sukses_m2c_pct,sukses_c2m_pct,e2e_m2c_ms,e2e_c2m_ms,konv_m2c_ms,konv_c2m_ms,cpu_m2c_pct,cpu_c2m_pct,loss_c2m_10dtk_pct,loss_c2m_20dtk_pct,loss_m2c_10dtk_pct,loss_m2c_20dtk_pct,cpu_m2c_10dtk_pct,cpu_m2c_20dtk_pct,integritas_pct
+marsel,Windows-11-10.0.26200-SP0,AMD Ryzen 7 6800H with Radeon Graphics,16,16.4 GB,3.14.3,10.0,1024,100.0,88.7381,3.4787,446.4595,2.3846,1.0083,0.9121,0.8851,89.5,94.5,0.0,0.0,2.481,3.6545,100.0
+celvin,Windows-10-10.0.26300-SP0,13th Gen Intel(R) Core(TM) i7-13650HX,20,25.5 GB,3.11.9,10.0,1024,100.0,88.7492,3.8557,483.5282,2.5403,1.1824,1.0337,1.044,89.5,94.5,0.0,0.0,2.6651,3.6,100.0
+raditya,Windows-11-10.0.26200-SP0,Intel(R) Core(TM) i5-10300H CPU @ 2.50GHz,8,17.0 GB,3.12.10,10.0,1024,100.0,88.7381,3.4654,417.707,2.104,0.7182,0.7196,0.7077,89.5,94.5,0.0,0.0,2.0286,2.4697,100.0
+erik,Windows-11-10.0.26200-SP0,11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz,12,16.9 GB,3.13.3,10.0,1024,100.0,88.7481,3.4464,433.5656,1.5936,0.6561,0.6712,0.6338,89.5,94.5,0.0,0.0,1.419,1.9152,100.0

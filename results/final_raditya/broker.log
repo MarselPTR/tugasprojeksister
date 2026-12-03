@@ -1,0 +1,600 @@
+2026-12-02 17:59:19,903 amqtt.broker.plugins INFO Loading plugins from config
+2026-12-02 17:59:19,956 transitions.core INFO Executed callback '<bound method Broker._log_state_change of <amqtt.broker.Broker object at 0x000001E4A0E957F0>>'
+2026-12-02 17:59:19,956 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 17:59:19,956 transitions.core INFO Finished processing state starting enter callbacks.
+2026-12-02 17:59:19,956 amqtt.broker INFO Listener 'default' bind to 127.0.0.1:1883 (max_connections=0)
+2026-12-02 17:59:19,956 transitions.core INFO Finished processing state starting exit callbacks.
+2026-12-02 17:59:19,956 transitions.core INFO Finished processing state started enter callbacks.
+2026-12-02 17:59:19,957 amqtt.broker INFO Starting session expiration monitor.
+2026-12-02 17:59:20,156 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 17:59:20,157 amqtt.broker INFO Connection from 127.0.0.1:48679 on listener 'default'
+2026-12-02 17:59:20,157 amqtt.broker ERROR No data from (client @=127.0.0.1:48679) : No data to decode MQTT packet fixed header
+2026-12-02 17:59:20,157 amqtt.broker WARNING Failed to initialize client session > No data to decode MQTT packet fixed header
+2026-12-02 17:59:20,157 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 17:59:20,511 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 17:59:20,511 amqtt.broker INFO Connection from 127.0.0.1:48694 on listener 'default'
+2026-12-02 17:59:20,512 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 17:59:20,512 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 17:59:20,512 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 17:59:20,535 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 17:59:20,535 amqtt.broker INFO Connection from 127.0.0.1:48701 on listener 'default'
+2026-12-02 17:59:20,536 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 17:59:20,536 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 17:59:20,536 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 17:59:20,540 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 17:59:20,540 amqtt.broker INFO Connection from 127.0.0.1:48704 on listener 'default'
+2026-12-02 17:59:20,541 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 17:59:20,541 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 17:59:20,541 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 17:59:20,954 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 17:59:20,954 amqtt.broker INFO Connection from 127.0.0.1:48709 on listener 'default'
+2026-12-02 17:59:20,976 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 17:59:20,976 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-matrix-r01, state=connected)>'
+2026-12-02 17:59:20,976 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:09:16,181 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:09:16,181 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-matrix-r01, state=disconnected)>'
+2026-12-02 18:09:16,182 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:09:16,182 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 18:09:20,571 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:09:20,571 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 18:09:20,572 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:09:20,572 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 18:09:21,576 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:09:21,576 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 18:09:21,576 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:09:21,577 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 18:09:22,215 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:09:22,217 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 18:09:22,217 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:09:22,217 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 18:09:22,867 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 18:09:22,867 amqtt.broker INFO Connection from 127.0.0.1:42624 on listener 'default'
+2026-12-02 18:09:22,867 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 18:09:22,867 amqtt.broker INFO Connection from 127.0.0.1:42625 on listener 'default'
+2026-12-02 18:09:22,868 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:09:22,868 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 18:09:22,868 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:09:22,878 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:09:22,878 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 18:09:22,878 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:09:22,887 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 18:09:22,887 amqtt.broker INFO Connection from 127.0.0.1:42630 on listener 'default'
+2026-12-02 18:09:22,909 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:09:22,910 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 18:09:22,910 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:09:23,284 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 18:09:23,284 amqtt.broker INFO Connection from 127.0.0.1:42635 on listener 'default'
+2026-12-02 18:09:23,285 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:09:23,285 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-matrix-r02, state=connected)>'
+2026-12-02 18:09:23,285 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:19:21,496 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:19:21,496 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-matrix-r02, state=disconnected)>'
+2026-12-02 18:19:21,496 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:19:21,496 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 18:19:25,901 amqtt.mqtt.protocol.handler WARNING BrokerProtocolHandler Unhandled exception in reader coro: ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None)
+2026-12-02 18:19:25,901 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:19:25,901 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 18:19:25,902 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:19:25,902 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 18:19:26,904 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:19:26,904 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 18:19:26,904 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:19:26,904 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 18:19:27,514 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:19:27,514 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 18:19:27,514 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:19:27,514 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 18:19:28,010 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 18:19:28,010 amqtt.broker INFO Connection from 127.0.0.1:28273 on listener 'default'
+2026-12-02 18:19:28,010 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:19:28,010 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 18:19:28,010 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:19:28,034 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 18:19:28,034 amqtt.broker INFO Connection from 127.0.0.1:28276 on listener 'default'
+2026-12-02 18:19:28,035 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:19:28,035 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 18:19:28,035 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:19:28,059 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 18:19:28,059 amqtt.broker INFO Connection from 127.0.0.1:28281 on listener 'default'
+2026-12-02 18:19:28,082 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:19:28,082 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 18:19:28,082 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:19:28,426 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 18:19:28,426 amqtt.broker INFO Connection from 127.0.0.1:28286 on listener 'default'
+2026-12-02 18:19:28,444 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:19:28,444 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-matrix-r03, state=connected)>'
+2026-12-02 18:19:28,444 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:29:27,665 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:29:27,665 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-matrix-r03, state=disconnected)>'
+2026-12-02 18:29:27,665 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:29:27,665 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 18:29:32,109 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:29:32,109 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 18:29:32,109 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:29:32,109 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 18:29:33,114 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:29:33,114 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 18:29:33,114 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:29:33,114 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 18:29:33,696 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:29:33,696 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 18:29:33,696 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:29:33,697 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 18:29:34,392 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 18:29:34,392 amqtt.broker INFO Connection from 127.0.0.1:10732 on listener 'default'
+2026-12-02 18:29:34,392 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 18:29:34,393 amqtt.broker INFO Connection from 127.0.0.1:10731 on listener 'default'
+2026-12-02 18:29:34,393 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:29:34,393 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 18:29:34,393 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:29:34,406 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:29:34,406 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 18:29:34,406 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:29:34,415 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 18:29:34,415 amqtt.broker INFO Connection from 127.0.0.1:10737 on listener 'default'
+2026-12-02 18:29:34,435 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:29:34,435 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 18:29:34,435 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:29:34,794 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 18:29:34,794 amqtt.broker INFO Connection from 127.0.0.1:10742 on listener 'default'
+2026-12-02 18:29:34,815 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:29:34,815 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-matrix-r04, state=connected)>'
+2026-12-02 18:29:34,816 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:39:34,526 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:39:34,526 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-matrix-r04, state=disconnected)>'
+2026-12-02 18:39:34,526 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:39:34,526 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 18:39:39,441 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:39:39,441 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 18:39:39,441 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:39:39,441 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 18:39:40,441 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:39:40,441 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 18:39:40,441 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:39:40,441 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 18:39:40,566 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:39:40,566 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 18:39:40,566 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:39:40,566 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 18:39:41,046 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 18:39:41,046 amqtt.broker INFO Connection from 127.0.0.1:28072 on listener 'default'
+2026-12-02 18:39:41,046 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 18:39:41,046 amqtt.broker INFO Connection from 127.0.0.1:28073 on listener 'default'
+2026-12-02 18:39:41,068 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:39:41,068 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 18:39:41,068 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:39:41,068 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:39:41,068 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 18:39:41,068 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:39:41,069 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 18:39:41,070 amqtt.broker INFO Connection from 127.0.0.1:28078 on listener 'default'
+2026-12-02 18:39:41,070 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:39:41,070 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 18:39:41,070 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:39:41,448 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 18:39:41,448 amqtt.broker INFO Connection from 127.0.0.1:28083 on listener 'default'
+2026-12-02 18:39:41,463 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:39:41,463 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-matrix-r05, state=connected)>'
+2026-12-02 18:39:41,463 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:49:41,479 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:49:41,479 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-matrix-r05, state=disconnected)>'
+2026-12-02 18:49:41,479 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:49:41,479 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 18:49:46,090 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:49:46,090 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 18:49:46,090 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:49:46,090 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 18:49:47,097 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:49:47,097 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 18:49:47,097 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:49:47,097 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 18:49:47,505 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:49:47,505 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 18:49:47,505 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:49:47,506 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 18:49:47,993 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 18:49:47,994 amqtt.broker INFO Connection from 127.0.0.1:62152 on listener 'default'
+2026-12-02 18:49:47,994 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:49:47,994 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 18:49:47,995 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:49:48,005 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 18:49:48,005 amqtt.broker INFO Connection from 127.0.0.1:62157 on listener 'default'
+2026-12-02 18:49:48,008 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 18:49:48,008 amqtt.broker INFO Connection from 127.0.0.1:62158 on listener 'default'
+2026-12-02 18:49:48,025 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:49:48,025 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 18:49:48,025 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:49:48,025 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:49:48,026 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 18:49:48,026 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:49:48,413 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 18:49:48,413 amqtt.broker INFO Connection from 127.0.0.1:62165 on listener 'default'
+2026-12-02 18:49:48,432 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:49:48,432 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-matrix-r06, state=connected)>'
+2026-12-02 18:49:48,432 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:59:48,645 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:59:48,645 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-matrix-r06, state=disconnected)>'
+2026-12-02 18:59:48,645 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:59:48,645 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 18:59:53,074 amqtt.mqtt.protocol.handler WARNING BrokerProtocolHandler Unhandled exception in reader coro: ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None)
+2026-12-02 18:59:53,074 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:59:53,074 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 18:59:53,074 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:59:53,075 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 18:59:54,079 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:59:54,079 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 18:59:54,079 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:59:54,079 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 18:59:54,691 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 18:59:54,691 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 18:59:54,691 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 18:59:54,691 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 18:59:55,243 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 18:59:55,243 amqtt.broker INFO Connection from 127.0.0.1:30932 on listener 'default'
+2026-12-02 18:59:55,243 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 18:59:55,244 amqtt.broker INFO Connection from 127.0.0.1:30931 on listener 'default'
+2026-12-02 18:59:55,245 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:59:55,245 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 18:59:55,245 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:59:55,245 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:59:55,245 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 18:59:55,245 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:59:55,267 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 18:59:55,267 amqtt.broker INFO Connection from 127.0.0.1:30937 on listener 'default'
+2026-12-02 18:59:55,268 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:59:55,268 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 18:59:55,268 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 18:59:55,704 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 18:59:55,704 amqtt.broker INFO Connection from 127.0.0.1:30942 on listener 'default'
+2026-12-02 18:59:55,717 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 18:59:55,717 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-matrix-r07, state=connected)>'
+2026-12-02 18:59:55,717 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:09:56,066 amqtt.mqtt.protocol.handler WARNING BrokerProtocolHandler Unhandled exception in reader coro: ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None)
+2026-12-02 19:09:56,066 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:09:56,066 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-matrix-r07, state=disconnected)>'
+2026-12-02 19:09:56,066 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:09:56,066 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 19:10:00,289 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:10:00,289 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 19:10:00,289 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:10:00,289 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 19:10:01,292 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:10:01,292 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 19:10:01,292 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:10:01,292 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 19:10:02,093 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:10:02,093 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 19:10:02,093 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:10:02,093 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 19:10:02,525 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 19:10:02,525 amqtt.broker INFO Connection from 127.0.0.1:35980 on listener 'default'
+2026-12-02 19:10:02,526 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:10:02,526 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 19:10:02,526 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:10:02,526 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 19:10:02,526 amqtt.broker INFO Connection from 127.0.0.1:35983 on listener 'default'
+2026-12-02 19:10:02,536 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:10:02,536 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 19:10:02,536 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:10:02,538 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 19:10:02,538 amqtt.broker INFO Connection from 127.0.0.1:35986 on listener 'default'
+2026-12-02 19:10:02,552 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:10:02,552 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 19:10:02,552 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:10:02,942 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 19:10:02,942 amqtt.broker INFO Connection from 127.0.0.1:36091 on listener 'default'
+2026-12-02 19:10:02,961 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:10:02,961 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-matrix-r08, state=connected)>'
+2026-12-02 19:10:02,961 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:20:03,429 amqtt.mqtt.protocol.handler WARNING BrokerProtocolHandler Unhandled exception in reader coro: ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None)
+2026-12-02 19:20:03,429 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:20:03,429 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-matrix-r08, state=disconnected)>'
+2026-12-02 19:20:03,429 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:20:03,429 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 19:20:07,589 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:20:07,589 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 19:20:07,589 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:20:07,589 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 19:20:08,592 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:20:08,592 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 19:20:08,592 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:20:08,592 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 19:20:09,453 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:20:09,453 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 19:20:09,453 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:20:09,453 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 19:20:10,083 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 19:20:10,083 amqtt.broker INFO Connection from 127.0.0.1:23266 on listener 'default'
+2026-12-02 19:20:10,099 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:20:10,099 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 19:20:10,099 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:20:10,106 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 19:20:10,106 amqtt.broker INFO Connection from 127.0.0.1:23271 on listener 'default'
+2026-12-02 19:20:10,109 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 19:20:10,109 amqtt.broker INFO Connection from 127.0.0.1:23272 on listener 'default'
+2026-12-02 19:20:10,132 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:20:10,132 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 19:20:10,132 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:20:10,132 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:20:10,132 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 19:20:10,132 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:20:10,519 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 19:20:10,519 amqtt.broker INFO Connection from 127.0.0.1:23279 on listener 'default'
+2026-12-02 19:20:10,541 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:20:10,542 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-matrix-r09, state=connected)>'
+2026-12-02 19:20:10,542 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:30:11,089 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:30:11,089 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-matrix-r09, state=disconnected)>'
+2026-12-02 19:30:11,089 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:30:11,089 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 19:30:16,166 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:30:16,166 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 19:30:16,166 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:30:16,166 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 19:30:17,136 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:30:17,136 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 19:30:17,136 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:30:17,136 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 19:30:17,168 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:30:17,168 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 19:30:17,168 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:30:17,169 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 19:30:17,654 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 19:30:17,654 amqtt.broker INFO Connection from 127.0.0.1:54162 on listener 'default'
+2026-12-02 19:30:17,654 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 19:30:17,654 amqtt.broker INFO Connection from 127.0.0.1:54163 on listener 'default'
+2026-12-02 19:30:17,655 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:30:17,655 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 19:30:17,655 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:30:17,675 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:30:17,675 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 19:30:17,676 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:30:17,677 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 19:30:17,677 amqtt.broker INFO Connection from 127.0.0.1:54168 on listener 'default'
+2026-12-02 19:30:17,690 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:30:17,690 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 19:30:17,690 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:30:18,069 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 19:30:18,069 amqtt.broker INFO Connection from 127.0.0.1:54173 on listener 'default'
+2026-12-02 19:30:18,086 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:30:18,086 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-matrix-r10, state=connected)>'
+2026-12-02 19:30:18,086 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:40:18,711 amqtt.mqtt.protocol.handler WARNING BrokerProtocolHandler Unhandled exception in reader coro: ConnectionAbortedError(10053, 'An established connection was aborted by the software in your host machine', None, 10053, None)
+2026-12-02 19:40:18,711 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:40:18,712 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-matrix-r10, state=disconnected)>'
+2026-12-02 19:40:18,712 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:40:18,712 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 19:40:23,724 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:40:23,724 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 19:40:23,724 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:40:23,724 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 19:40:24,729 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:40:24,729 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 19:40:24,729 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:40:24,730 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 19:40:24,745 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:40:24,745 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 19:40:24,745 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:40:24,745 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 19:40:25,207 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 19:40:25,207 amqtt.broker INFO Connection from 127.0.0.1:55035 on listener 'default'
+2026-12-02 19:40:25,207 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 19:40:25,207 amqtt.broker INFO Connection from 127.0.0.1:55034 on listener 'default'
+2026-12-02 19:40:25,212 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 19:40:25,212 amqtt.broker INFO Connection from 127.0.0.1:55036 on listener 'default'
+2026-12-02 19:40:25,221 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:40:25,221 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 19:40:25,221 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:40:25,221 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:40:25,221 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 19:40:25,221 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:40:25,236 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:40:25,236 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 19:40:25,236 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:40:25,618 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 19:40:25,618 amqtt.broker INFO Connection from 127.0.0.1:55045 on listener 'default'
+2026-12-02 19:40:25,628 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:40:25,628 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-rate10-r01, state=connected)>'
+2026-12-02 19:40:25,629 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:40:46,741 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:40:46,741 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-rate10-r01, state=disconnected)>'
+2026-12-02 19:40:46,741 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:40:46,741 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 19:40:51,246 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:40:51,246 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 19:40:51,246 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:40:51,246 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 19:40:52,261 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:40:52,261 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 19:40:52,261 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:40:52,261 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 19:40:52,793 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:40:52,793 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 19:40:52,793 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:40:52,793 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 19:40:53,423 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 19:40:53,423 amqtt.broker INFO Connection from 127.0.0.1:55056 on listener 'default'
+2026-12-02 19:40:53,439 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:40:53,439 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 19:40:53,439 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:40:53,449 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 19:40:53,449 amqtt.broker INFO Connection from 127.0.0.1:55063 on listener 'default'
+2026-12-02 19:40:53,449 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 19:40:53,449 amqtt.broker INFO Connection from 127.0.0.1:55064 on listener 'default'
+2026-12-02 19:40:53,471 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:40:53,471 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 19:40:53,471 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:40:53,471 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:40:53,471 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 19:40:53,471 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:40:53,876 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 19:40:53,876 amqtt.broker INFO Connection from 127.0.0.1:55071 on listener 'default'
+2026-12-02 19:40:53,877 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:40:53,877 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-rate10-r02, state=connected)>'
+2026-12-02 19:40:53,877 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:41:14,981 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:41:14,981 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-rate10-r02, state=disconnected)>'
+2026-12-02 19:41:14,981 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:41:14,981 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 19:41:19,494 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:41:19,494 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 19:41:19,494 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:41:19,494 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 19:41:20,500 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:41:20,501 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 19:41:20,501 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:41:20,501 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 19:41:21,017 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:41:21,017 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 19:41:21,017 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:41:21,018 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 19:41:21,673 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 19:41:21,674 amqtt.broker INFO Connection from 127.0.0.1:55089 on listener 'default'
+2026-12-02 19:41:21,677 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 19:41:21,677 amqtt.broker INFO Connection from 127.0.0.1:55090 on listener 'default'
+2026-12-02 19:41:21,680 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 19:41:21,680 amqtt.broker INFO Connection from 127.0.0.1:55091 on listener 'default'
+2026-12-02 19:41:21,694 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:41:21,694 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 19:41:21,694 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:41:21,694 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:41:21,695 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 19:41:21,695 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:41:21,695 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:41:21,695 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 19:41:21,695 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:41:22,114 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 19:41:22,114 amqtt.broker INFO Connection from 127.0.0.1:55100 on listener 'default'
+2026-12-02 19:41:22,135 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:41:22,135 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-rate10-r03, state=connected)>'
+2026-12-02 19:41:22,135 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:41:43,246 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:41:43,246 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-rate10-r03, state=disconnected)>'
+2026-12-02 19:41:43,246 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:41:43,246 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 19:41:47,726 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:41:47,726 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 19:41:47,726 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:41:47,726 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 19:41:48,728 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:41:48,728 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 19:41:48,728 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:41:48,728 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 19:41:49,260 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:41:49,260 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 19:41:49,260 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:41:49,261 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 19:41:49,888 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 19:41:49,888 amqtt.broker INFO Connection from 127.0.0.1:55112 on listener 'default'
+2026-12-02 19:41:49,905 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:41:49,905 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 19:41:49,905 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:41:49,920 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 19:41:49,920 amqtt.broker INFO Connection from 127.0.0.1:55120 on listener 'default'
+2026-12-02 19:41:49,921 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 19:41:49,921 amqtt.broker INFO Connection from 127.0.0.1:55119 on listener 'default'
+2026-12-02 19:41:49,922 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:41:49,922 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 19:41:49,922 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:41:49,937 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:41:49,937 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 19:41:49,937 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:41:50,355 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 19:41:50,355 amqtt.broker INFO Connection from 127.0.0.1:55127 on listener 'default'
+2026-12-02 19:41:50,378 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:41:50,378 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-rate20-r01, state=connected)>'
+2026-12-02 19:41:50,379 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:42:01,537 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:42:01,537 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-rate20-r01, state=disconnected)>'
+2026-12-02 19:42:01,537 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:42:01,537 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 19:42:05,956 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:42:05,956 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 19:42:05,956 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:42:05,957 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 19:42:06,975 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:42:06,975 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 19:42:06,975 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:42:06,975 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 19:42:07,559 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:42:07,559 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 19:42:07,559 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:42:07,559 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 19:42:08,215 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 19:42:08,215 amqtt.broker INFO Connection from 127.0.0.1:55137 on listener 'default'
+2026-12-02 19:42:08,216 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:42:08,216 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 19:42:08,216 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:42:08,234 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 19:42:08,234 amqtt.broker INFO Connection from 127.0.0.1:55144 on listener 'default'
+2026-12-02 19:42:08,234 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 19:42:08,234 amqtt.broker INFO Connection from 127.0.0.1:55145 on listener 'default'
+2026-12-02 19:42:08,235 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:42:08,235 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 19:42:08,235 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:42:08,248 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:42:08,249 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 19:42:08,249 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:42:08,667 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 19:42:08,667 amqtt.broker INFO Connection from 127.0.0.1:55152 on listener 'default'
+2026-12-02 19:42:08,690 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:42:08,691 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-rate20-r02, state=connected)>'
+2026-12-02 19:42:08,691 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:42:19,847 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:42:19,847 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-rate20-r02, state=disconnected)>'
+2026-12-02 19:42:19,847 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:42:19,847 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 19:42:24,280 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:42:24,280 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 19:42:24,280 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:42:24,280 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 19:42:25,281 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:42:25,281 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 19:42:25,281 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:42:25,281 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 19:42:25,875 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:42:25,875 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 19:42:25,875 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:42:25,875 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 19:42:26,544 amqtt.broker INFO Listener 'default': Connection acquired; 1/∞ connections in use
+2026-12-02 19:42:26,544 amqtt.broker INFO Connection from 127.0.0.1:55162 on listener 'default'
+2026-12-02 19:42:26,561 amqtt.broker INFO Listener 'default': Connection acquired; 2/∞ connections in use
+2026-12-02 19:42:26,561 amqtt.broker INFO Connection from 127.0.0.1:55167 on listener 'default'
+2026-12-02 19:42:26,562 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:42:26,562 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-m2c-sub, state=connected)>'
+2026-12-02 19:42:26,562 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:42:26,563 amqtt.broker INFO Listener 'default': Connection acquired; 3/∞ connections in use
+2026-12-02 19:42:26,563 amqtt.broker INFO Connection from 127.0.0.1:55170 on listener 'default'
+2026-12-02 19:42:26,565 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:42:26,565 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=conv-c2m-pub, state=connected)>'
+2026-12-02 19:42:26,565 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:42:26,567 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:42:26,567 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=sub-sister/c2m, state=connected)>'
+2026-12-02 19:42:26,567 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:42:26,991 amqtt.broker INFO Listener 'default': Connection acquired; 4/∞ connections in use
+2026-12-02 19:42:26,992 amqtt.broker INFO Connection from 127.0.0.1:55177 on listener 'default'
+2026-12-02 19:42:27,010 transitions.core INFO Finished processing state new exit callbacks.
+2026-12-02 19:42:27,010 transitions.core INFO Executed callback '<bound method Session._on_enter_connected of Session(clientId=pub-m2c-rate20-r03, state=connected)>'
+2026-12-02 19:42:27,010 transitions.core INFO Finished processing state connected enter callbacks.
+2026-12-02 19:42:38,172 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:42:38,172 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=pub-m2c-rate20-r03, state=disconnected)>'
+2026-12-02 19:42:38,172 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:42:38,172 amqtt.broker INFO Listener 'default': Connection released; 3/∞ connections in use
+2026-12-02 19:42:42,573 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:42:42,573 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-c2m-pub, state=disconnected)>'
+2026-12-02 19:42:42,573 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:42:42,573 amqtt.broker INFO Listener 'default': Connection released; 2/∞ connections in use
+2026-12-02 19:42:43,589 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:42:43,589 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=sub-sister/c2m, state=disconnected)>'
+2026-12-02 19:42:43,589 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:42:43,589 amqtt.broker INFO Listener 'default': Connection released; 1/∞ connections in use
+2026-12-02 19:42:44,197 transitions.core INFO Finished processing state connected exit callbacks.
+2026-12-02 19:42:44,197 transitions.core INFO Executed callback '<bound method Session._on_enter_disconnected of Session(clientId=conv-m2c-sub, state=disconnected)>'
+2026-12-02 19:42:44,197 transitions.core INFO Finished processing state disconnected enter callbacks.
+2026-12-02 19:42:44,198 amqtt.broker INFO Listener 'default': Connection released; 0/∞ connections in use
+2026-12-02 19:42:44,626 amqtt.broker INFO Shutting down broker...
+2026-12-02 19:42:44,626 transitions.core INFO Finished processing state started exit callbacks.
+2026-12-02 19:42:44,626 transitions.core INFO Finished processing state stopping enter callbacks.
+2026-12-02 19:42:44,627 amqtt.broker INFO Broker closed
+2026-12-02 19:42:44,627 transitions.core INFO Finished processing state stopping exit callbacks.
+2026-12-02 19:42:44,627 transitions.core INFO Finished processing state stopped enter callbacks.
